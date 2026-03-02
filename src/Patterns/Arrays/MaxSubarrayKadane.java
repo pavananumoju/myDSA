@@ -43,6 +43,5 @@ public class MaxSubarrayKadane {
 //        solve(arr1);
         solve_2(arr1);
 
-        // Print result
     }
 }
