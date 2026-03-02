@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Compiled files
+out/
+*.class
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
